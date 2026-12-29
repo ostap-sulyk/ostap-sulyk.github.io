@@ -2,7 +2,7 @@
 // comes first, so a new version shows up on the next launch. Other requests, the old site at /old-site/
 // included, go straight to the network.
 const PAGE = 'charts-page';
-const OWN = ['/', '/index.html', '/config.js', '/sheets.js', '/manifest.webmanifest'];
+const OWN = ['/', '/index.html', '/config.js', '/manifest.webmanifest'];
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));

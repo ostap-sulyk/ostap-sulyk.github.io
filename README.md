@@ -5,9 +5,6 @@ The charts page as a public website. Each visitor signs in with Google and the p
 
 - `index.html`: built from the React app in `../charts-app` by `./build.sh`. Rebuild after every change there.
 - `charts/`: sends old links from `/charts/` (where the site used to be) to the same pages at the root.
-- `sheets.js`: sign-in, the sheet picker, a new-sheet template, and reading and writing the sheet's cells.
-  What the cells mean is in `../charts-app/src/lib/sheetRules.ts`, which `index.html` carries and Code.gs shares.
-  If you change the sheet layout there, change the template here too.
 - `config.js`: three public values from your Google Cloud project (below).
 
 The site asks only for the `drive.file` permission. It can open just the sheets a visitor picks or
@@ -28,8 +25,8 @@ creates on this site, so Google doesn't require a security review.
 
 ## Hosting (free)
 
-Any static host works. With GitHub Pages: make a repository, upload `index.html`, `sheets.js` and
-`config.js`, then **Settings → Pages → Deploy from branch**. The address it gives you is the one to list
+Any static host works. With GitHub Pages: make a repository, upload `index.html`, `config.js`,
+`sw.js`, `manifest.webmanifest`, `fonts/`, `icons/` and `stamps/`, then **Settings → Pages → Deploy from branch**. The address it gives you is the one to list
 in steps 4 and 5.
 
 ## How a visitor uses it
